@@ -1,0 +1,57 @@
+{
+  "name": "n8n-nodes-vissi",
+  "version": "1.0.0",
+  "description": "n8n nodes for Vissi: publish and schedule social media posts and react to published or failed posts.",
+  "keywords": [
+    "n8n-community-node-package",
+    "vissi",
+    "social media",
+    "scheduling",
+    "bluesky",
+    "linkedin",
+    "mastodon"
+  ],
+  "license": "MIT",
+  "homepage": "https://vissiai.com",
+  "author": {
+    "name": "Novissium Ltd",
+    "email": "dev@novissium.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Novissium/n8n-nodes-vissi.git"
+  },
+  "engines": {
+    "node": ">=20.15"
+  },
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc && node scripts/copy-icons.js",
+    
+    "lint": "n8n-node lint"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/VissiApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Vissi/Vissi.node.js",
+      "dist/nodes/Vissi/VissiTrigger.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "^1.4.2",
+    "@types/node": "^22.0.0",
+    "eslint": "^9.29.0",
+    "n8n-workflow": "*",
+    "typescript": "^5.6.0"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
