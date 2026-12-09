@@ -182,23 +182,6 @@ export class Vissi implements INodeType {
 							{ name: 'Only Me', value: 'SELF_ONLY' },
 						],
 					},
-					{
-						displayName: 'YouTube: Video Title',
-						name: 'youtubeTitle',
-						type: 'string',
-						default: '',
-					},
-					{
-						displayName: 'YouTube: Who Can See the Video',
-						name: 'youtubePrivacy',
-						type: 'options',
-						default: 'public',
-						options: [
-							{ name: 'Private', value: 'private' },
-							{ name: 'Public', value: 'public' },
-							{ name: 'Unlisted', value: 'unlisted' },
-						],
-					},
 				],
 			},
 			{
@@ -335,13 +318,6 @@ async function createPost(this: IExecuteFunctions, i: number): Promise<IDataObje
 	if (extra.acknowledgeNotes) args.acknowledge_notes = true;
 
 	const options: IDataObject = {};
-
-	if (extra.youtubeTitle || extra.youtubePrivacy) {
-		options.youtube = {
-			...(extra.youtubeTitle ? { title: extra.youtubeTitle } : {}),
-			...(extra.youtubePrivacy ? { privacy: extra.youtubePrivacy } : {}),
-		};
-	}
 
 	if (extra.tiktokPrivacy) options.tiktok = { privacy: extra.tiktokPrivacy };
 

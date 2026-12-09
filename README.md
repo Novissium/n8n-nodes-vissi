@@ -23,7 +23,7 @@ Connecting tools is included in Vissi's paid plans.
 
 | Resource | Operation | Notes |
 | --- | --- | --- |
-| Post | Create | Text, channels, when (now, at a set time, next free posting time, draft), images or videos from public URLs, alt text, options for YouTube, TikTok and Pinterest |
+| Post | Create | Text, channels, when (now, at a set time, next free posting time, draft), images or videos from public URLs, alt text, options for TikTok and Pinterest (YouTube is not available through the Vissi API) |
 | Post | Get | By post ID, with status, link and error per channel |
 | Post | Get Many | Filter by status (all, drafts, scheduled, published, failed), newest first |
 | Post | Delete | Deletes the post in Vissi |
