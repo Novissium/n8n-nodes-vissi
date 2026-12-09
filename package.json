@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-vissi",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "n8n nodes for Vissi: publish and schedule social media posts and react to published or failed posts.",
   "keywords": [
     "n8n-community-node-package",
